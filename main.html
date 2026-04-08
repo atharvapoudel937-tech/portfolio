@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atharva Portfolio</title>
+</head>
+<body>
+
+    <!-- INTRO -->
+    <section id="intro">
+        <section id="text">
+            <h1 id="typing"></h1>
+        </section>
+
+        <section id="image">
+            <img src="images/617123907_18020962247798819_5696640232358506620_n.jpg">
+        </section>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <search id="Talk">
+
+        <!-- VISION -->
+        <section id="vision">
+            <h4>What I am working towards?</h4>
+            <p>
+                Every single one of us has a unique mind and creativity that allows us to
+                create something beautiful. Technology is just another medium for that.
+                <br><br>
+                I want to explore technology to help people like me showcase their talents
+                and interests through digital platforms.
+            </p>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <section id="skillbox">
+                <p>🎤 Public Speaking</p>
+                <p>💻 Web Development</p>
+                <p>🐍 Python</p>
+                <p>🎨 Canva</p>
+            </section>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="info">
+            <h2>Contact Me</h2>
+
+            <p>📞 Phone: 9705991014</p>
+            <p>📧 Email: atharvapoudel937@gmail.com</p>
+
+            <section id="social">
+                <a href="https://www.instagram.com/atharvapoudyal9/" target="_blank">Instagram</a>
+                <a href="https://www.facebook.com/ak.ap.319/" target="_blank">Facebook</a>
+                <a href="https://github.com/atharvapoudel937-tech?tab=repositories" target="_blank">GitHub</a>
+            </section>
+        </section>
+
+    </search>
+
+    <!-- TYPING SCRIPT -->
+    <script>
+        const text = "Hello there... I am Atharva Poudyal";
+        let index = 0;
+
+        function typeEffect() {
+            if (index < text.length) {
+                document.getElementById("typing").innerHTML += text.charAt(index);
+                index++;
+                setTimeout(typeEffect, 60);
+            }
+        }
+
+        window.onload = typeEffect;
+    </script>
+
+</body>
+</html>
